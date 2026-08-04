@@ -1,0 +1,508 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - table [ref=e2]:
+    - rowgroup [ref=e3]:
+      - row "vtiger-crm-logo.gif Search... Find Administrator" [ref=e4]:
+        - cell "vtiger-crm-logo.gif" [ref=e5]:
+          - img "vtiger-crm-logo.gif" [ref=e6]
+        - cell "Search... Find" [ref=e7]:
+          - table [ref=e9]:
+            - rowgroup [ref=e10]:
+              - row "Search... Find" [ref=e11]:
+                - cell "Search..." [ref=e12]:
+                  - textbox [ref=e13]: Search...
+                - cell [ref=e14]:
+                  - link:
+                    - /url: javascript:void(0);
+                    - img [ref=e15] [cursor=pointer]
+                - cell "Find" [ref=e16]:
+                  - button "Find" [ref=e17] [cursor=pointer]
+        - cell "Administrator" [ref=e18]:
+          - table [ref=e19]:
+            - rowgroup [ref=e20]:
+              - row "Administrator" [ref=e21]:
+                - cell "Administrator" [ref=e22]
+                - cell [ref=e23]:
+                  - img [ref=e24]
+                - cell [ref=e25]:
+                  - img [ref=e27]
+                - cell [ref=e28]:
+                  - img [ref=e29]
+  - table [ref=e30]:
+    - rowgroup [ref=e31]:
+      - row "Calendar Leads Organizations Contacts Opportunities Products Documents Email Trouble Tickets Dashboard More Quick Create..." [ref=e32]:
+        - cell [ref=e33]:
+          - link [ref=e34] [cursor=pointer]:
+            - /url: index.php?module=Home&action=index&parenttab=My Home Page
+            - img [ref=e35]
+        - cell "Calendar Leads Organizations Contacts Opportunities Products Documents Email Trouble Tickets Dashboard More Quick Create..." [ref=e36]:
+          - table [ref=e37]:
+            - rowgroup [ref=e38]:
+              - row "Calendar Leads Organizations Contacts Opportunities Products Documents Email Trouble Tickets Dashboard More Quick Create..." [ref=e39]:
+                - cell [ref=e40]:
+                  - img [ref=e41]
+                - cell "Calendar" [ref=e42]:
+                  - link "Calendar" [ref=e43] [cursor=pointer]:
+                    - /url: index.php?module=Calendar&action=index
+                - cell [ref=e44]:
+                  - img [ref=e45]
+                - cell "Leads" [ref=e46]:
+                  - link "Leads" [ref=e47] [cursor=pointer]:
+                    - /url: index.php?module=Leads&action=index
+                - cell [ref=e48]:
+                  - img [ref=e49]
+                - cell "Organizations" [ref=e50]:
+                  - link "Organizations" [ref=e51] [cursor=pointer]:
+                    - /url: index.php?module=Accounts&action=index
+                - cell [ref=e52]:
+                  - img [ref=e53]
+                - cell "Contacts" [ref=e54]:
+                  - link "Contacts" [ref=e55] [cursor=pointer]:
+                    - /url: index.php?module=Contacts&action=index
+                - cell [ref=e56]:
+                  - img [ref=e57]
+                - cell "Opportunities" [ref=e58]:
+                  - link "Opportunities" [ref=e59] [cursor=pointer]:
+                    - /url: index.php?module=Potentials&action=index
+                - cell [ref=e60]:
+                  - img [ref=e61]
+                - cell "Products" [ref=e62]:
+                  - link "Products" [ref=e63] [cursor=pointer]:
+                    - /url: index.php?module=Products&action=index
+                - cell [ref=e64]:
+                  - img [ref=e65]
+                - cell "Documents" [ref=e66]:
+                  - link "Documents" [ref=e67] [cursor=pointer]:
+                    - /url: index.php?module=Documents&action=index
+                - cell [ref=e68]:
+                  - img [ref=e69]
+                - cell "Email" [ref=e70]:
+                  - link "Email" [ref=e71] [cursor=pointer]:
+                    - /url: index.php?module=Emails&action=index
+                - cell [ref=e72]:
+                  - img [ref=e73]
+                - cell "Trouble Tickets" [ref=e74]:
+                  - link "Trouble Tickets" [ref=e75] [cursor=pointer]:
+                    - /url: index.php?module=HelpDesk&action=index
+                - cell [ref=e76]:
+                  - img [ref=e77]
+                - cell "Dashboard" [ref=e78]:
+                  - link "Dashboard" [ref=e79] [cursor=pointer]:
+                    - /url: index.php?module=Dashboard&action=index
+                - cell [ref=e80]:
+                  - img [ref=e81]
+                - cell "More" [ref=e82]:
+                  - link "More" [ref=e83] [cursor=pointer]:
+                    - /url: javascript:;
+                    - text: More
+                    - img [ref=e84]
+                - cell [ref=e85]:
+                  - img [ref=e86]
+                - cell "Quick Create..." [ref=e87]:
+                  - combobox [ref=e88]:
+                    - option "Quick Create..." [selected]
+                    - option "New Organization"
+                    - option "New Asset"
+                    - option "New To Do"
+                    - option "New Campaign"
+                    - option "New Comment"
+                    - option "New Contact"
+                    - option "New Document"
+                    - option "New Event"
+                    - option "New Ticket"
+                    - option "New Lead"
+                    - option "New Opportunity"
+                    - option "New PriceBook"
+                    - option "New Product"
+                    - option "New Project"
+                    - option "New Project Milestone"
+                    - option "New Project Task"
+                    - option "New Service Contract"
+                    - option "New Service"
+                    - option "New Vendor"
+        - cell [ref=e89]
+  - table [ref=e90]:
+    - rowgroup [ref=e91]:
+      - row [ref=e92]:
+        - cell [ref=e93]:
+          - table [ref=e94]:
+            - rowgroup [ref=e95]:
+              - row [ref=e96]:
+                - cell [ref=e97]
+              - row "Leads Create Lead... Open Calendar... Show World Clock... Open Calculator... Chat... Last Viewed Import Leads Export Leads Leads Settings" [ref=e98]:
+                - cell "Leads" [ref=e99]:
+                  - link "Leads" [ref=e100] [cursor=pointer]:
+                    - /url: index.php?action=ListView&module=Leads&parenttab=Marketing
+                - cell "Create Lead... Open Calendar... Show World Clock... Open Calculator... Chat... Last Viewed Import Leads Export Leads Leads Settings" [ref=e101]:
+                  - table [ref=e102]:
+                    - rowgroup [ref=e103]:
+                      - row "Create Lead... Open Calendar... Show World Clock... Open Calculator... Chat... Last Viewed Import Leads Export Leads Leads Settings" [ref=e104]:
+                        - cell [ref=e105]
+                        - cell "Create Lead..." [ref=e106]:
+                          - table [ref=e107]:
+                            - rowgroup [ref=e108]:
+                              - row "Create Lead..." [ref=e109]:
+                                - cell "Create Lead..." [ref=e110]:
+                                  - table [ref=e111]:
+                                    - rowgroup [ref=e112]:
+                                      - row "Create Lead..." [ref=e113]:
+                                        - cell "Create Lead..." [ref=e114]:
+                                          - link "Create Lead..." [ref=e115] [cursor=pointer]:
+                                            - /url: index.php?module=Leads&action=EditView&return_action=DetailView&parenttab=Marketing
+                                            - img "Create Lead..." [ref=e116]
+                                        - cell [ref=e117]:
+                                          - img [ref=e118]
+                        - cell [ref=e119]
+                        - cell "Open Calendar... Show World Clock... Open Calculator... Chat... Last Viewed" [ref=e120]:
+                          - table [ref=e121]:
+                            - rowgroup [ref=e122]:
+                              - row "Open Calendar... Show World Clock... Open Calculator... Chat... Last Viewed" [ref=e123]:
+                                - cell "Open Calendar..." [ref=e124]:
+                                  - link "Open Calendar..." [ref=e125] [cursor=pointer]:
+                                    - /url: javascript:;
+                                    - img "Open Calendar..." [ref=e126]
+                                - cell "Show World Clock..." [ref=e127]:
+                                  - link "Show World Clock..." [ref=e128] [cursor=pointer]:
+                                    - /url: javascript:;
+                                    - img "Show World Clock..." [ref=e129]
+                                - cell "Open Calculator..." [ref=e130]:
+                                  - link "Open Calculator..." [ref=e131] [cursor=pointer]:
+                                    - /url: "#"
+                                    - img "Open Calculator..." [ref=e132]
+                                - cell "Chat..." [ref=e133]:
+                                  - link "Chat..." [ref=e134] [cursor=pointer]:
+                                    - /url: javascript:;
+                                    - img "Chat..." [ref=e135]
+                                - cell "Last Viewed" [ref=e136]:
+                                  - img "Last Viewed" [ref=e137]
+                        - cell [ref=e138]
+                        - cell "Import Leads Export Leads" [ref=e139]:
+                          - table [ref=e140]:
+                            - rowgroup [ref=e141]:
+                              - row "Import Leads Export Leads" [ref=e142]:
+                                - cell "Import Leads" [ref=e143]:
+                                  - link "Import Leads" [ref=e144] [cursor=pointer]:
+                                    - /url: index.php?module=Leads&action=Import&step=1&return_module=Leads&return_action=index&parenttab=Marketing
+                                    - img "Import Leads" [ref=e145]
+                                - cell "Export Leads" [ref=e146]:
+                                  - link "Export Leads" [ref=e147] [cursor=pointer]:
+                                    - /url: javascript:void(0)
+                                    - img "Export Leads" [ref=e148]
+                                - cell [ref=e149]:
+                                  - img [ref=e150]
+                        - cell [ref=e151]
+                        - cell "Leads Settings" [ref=e152]:
+                          - table [ref=e153]:
+                            - rowgroup [ref=e154]:
+                              - row "Leads Settings" [ref=e155]:
+                                - cell "Leads Settings" [ref=e156]:
+                                  - link "Leads Settings" [ref=e157] [cursor=pointer]:
+                                    - /url: index.php?module=Settings&action=ModuleManager&module_settings=true&formodule=Leads&parenttab=Settings
+                                    - img "Leads Settings" [ref=e158]
+          - table [ref=e159]:
+            - rowgroup [ref=e160]:
+              - 'row "[ LEA18 ] Yadav Rahul - Lead Information Updated today (04 Jul 2026) By Administrator Lead Information More Information Edit Duplicate Delete Previous JUMP Next Hide Lead Information First Name Mr. Rahul Lead No LEA18 Last Name Yadav Phone Company svam Mobile Title Fax Lead Source --None-- Email Industry --None-- Website Annual Revenue ($) 0 Lead Status --None-- No Of Employees Rating --None-- Secondary Email Assigned To Administrator Modified Time 2026-07-04 06:14:32 Created Time 2026-07-04 06:14:32 Locate Map Hide Address Information Street PO Box Postal Code City Country State Hide Description Information Description Hide Comments Information Show : All Add Comment Save or Clear Actions Send Mail Add Event Add To Do Convert Lead Add Note Send SMS Select template to Mail Merge: Create Mail Merge templates Lead Information More Information Edit Duplicate Delete Previous JUMP Next" [ref=e161]':
+                - cell [ref=e162]:
+                  - img [ref=e163]
+                - 'cell "[ LEA18 ] Yadav Rahul - Lead Information Updated today (04 Jul 2026) By Administrator Lead Information More Information Edit Duplicate Delete Previous JUMP Next Hide Lead Information First Name Mr. Rahul Lead No LEA18 Last Name Yadav Phone Company svam Mobile Title Fax Lead Source --None-- Email Industry --None-- Website Annual Revenue ($) 0 Lead Status --None-- No Of Employees Rating --None-- Secondary Email Assigned To Administrator Modified Time 2026-07-04 06:14:32 Created Time 2026-07-04 06:14:32 Locate Map Hide Address Information Street PO Box Postal Code City Country State Hide Description Information Description Hide Comments Information Show : All Add Comment Save or Clear Actions Send Mail Add Event Add To Do Convert Lead Add Note Send SMS Select template to Mail Merge: Create Mail Merge templates Lead Information More Information Edit Duplicate Delete Previous JUMP Next" [ref=e164]':
+                  - generic [ref=e165]:
+                    - table [ref=e166]:
+                      - rowgroup [ref=e167]:
+                        - row "[ LEA18 ] Yadav Rahul - Lead Information Updated today (04 Jul 2026) By Administrator" [ref=e168]:
+                          - cell "[ LEA18 ] Yadav Rahul - Lead Information Updated today (04 Jul 2026) By Administrator" [ref=e169]
+                    - table [ref=e170]:
+                      - rowgroup [ref=e171]:
+                        - row "Lead Information More Information Edit Duplicate Delete Previous JUMP Next" [ref=e172]:
+                          - cell "Lead Information More Information Edit Duplicate Delete Previous JUMP Next" [ref=e173]:
+                            - table [ref=e174]:
+                              - rowgroup [ref=e175]:
+                                - row "Lead Information More Information Edit Duplicate Delete Previous JUMP Next" [ref=e176]:
+                                  - cell [ref=e177]
+                                  - cell "Lead Information" [ref=e178]
+                                  - cell [ref=e179]
+                                  - cell "More Information" [ref=e180] [cursor=pointer]:
+                                    - link "More Information" [ref=e181]:
+                                      - /url: index.php?action=CallRelatedList&module=Leads&record=132&parenttab=Marketing
+                                  - cell "Edit Duplicate Delete Previous JUMP Next" [ref=e182]:
+                                    - button "Edit" [ref=e183]
+                                    - button "Duplicate" [ref=e184]
+                                    - button "Delete" [ref=e185]
+                                    - img "Previous" [ref=e186]
+                                    - img "JUMP" [ref=e187]
+                                    - img "Next" [ref=e188]
+                        - 'row "Hide Lead Information First Name Mr. Rahul Lead No LEA18 Last Name Yadav Phone Company svam Mobile Title Fax Lead Source --None-- Email Industry --None-- Website Annual Revenue ($) 0 Lead Status --None-- No Of Employees Rating --None-- Secondary Email Assigned To Administrator Modified Time 2026-07-04 06:14:32 Created Time 2026-07-04 06:14:32 Locate Map Hide Address Information Street PO Box Postal Code City Country State Hide Description Information Description Hide Comments Information Show : All Add Comment Save or Clear Actions Send Mail Add Event Add To Do Convert Lead Add Note Send SMS Select template to Mail Merge: Create Mail Merge templates" [ref=e189]':
+                          - 'cell "Hide Lead Information First Name Mr. Rahul Lead No LEA18 Last Name Yadav Phone Company svam Mobile Title Fax Lead Source --None-- Email Industry --None-- Website Annual Revenue ($) 0 Lead Status --None-- No Of Employees Rating --None-- Secondary Email Assigned To Administrator Modified Time 2026-07-04 06:14:32 Created Time 2026-07-04 06:14:32 Locate Map Hide Address Information Street PO Box Postal Code City Country State Hide Description Information Description Hide Comments Information Show : All Add Comment Save or Clear Actions Send Mail Add Event Add To Do Convert Lead Add Note Send SMS Select template to Mail Merge: Create Mail Merge templates" [ref=e190]':
+                            - table [ref=e191]:
+                              - rowgroup [ref=e192]:
+                                - 'row "Hide Lead Information First Name Mr. Rahul Lead No LEA18 Last Name Yadav Phone Company svam Mobile Title Fax Lead Source --None-- Email Industry --None-- Website Annual Revenue ($) 0 Lead Status --None-- No Of Employees Rating --None-- Secondary Email Assigned To Administrator Modified Time 2026-07-04 06:14:32 Created Time 2026-07-04 06:14:32 Locate Map Hide Address Information Street PO Box Postal Code City Country State Hide Description Information Description Hide Comments Information Show : All Add Comment Save or Clear Actions Send Mail Add Event Add To Do Convert Lead Add Note Send SMS Select template to Mail Merge: Create Mail Merge templates" [ref=e193]':
+                                  - 'cell "Hide Lead Information First Name Mr. Rahul Lead No LEA18 Last Name Yadav Phone Company svam Mobile Title Fax Lead Source --None-- Email Industry --None-- Website Annual Revenue ($) 0 Lead Status --None-- No Of Employees Rating --None-- Secondary Email Assigned To Administrator Modified Time 2026-07-04 06:14:32 Created Time 2026-07-04 06:14:32 Locate Map Hide Address Information Street PO Box Postal Code City Country State Hide Description Information Description Hide Comments Information Show : All Add Comment Save or Clear" [ref=e194]':
+                                    - table [ref=e195]:
+                                      - rowgroup [ref=e196]:
+                                        - 'row "Hide Lead Information First Name Mr. Rahul Lead No LEA18 Last Name Yadav Phone Company svam Mobile Title Fax Lead Source --None-- Email Industry --None-- Website Annual Revenue ($) 0 Lead Status --None-- No Of Employees Rating --None-- Secondary Email Assigned To Administrator Modified Time 2026-07-04 06:14:32 Created Time 2026-07-04 06:14:32 Locate Map Hide Address Information Street PO Box Postal Code City Country State Hide Description Information Description Hide Comments Information Show : All Add Comment Save or Clear" [ref=e197]':
+                                          - 'cell "Hide Lead Information First Name Mr. Rahul Lead No LEA18 Last Name Yadav Phone Company svam Mobile Title Fax Lead Source --None-- Email Industry --None-- Website Annual Revenue ($) 0 Lead Status --None-- No Of Employees Rating --None-- Secondary Email Assigned To Administrator Modified Time 2026-07-04 06:14:32 Created Time 2026-07-04 06:14:32 Locate Map Hide Address Information Street PO Box Postal Code City Country State Hide Description Information Description Hide Comments Information Show : All Add Comment Save or Clear" [ref=e198]':
+                                            - table [ref=e199]:
+                                              - rowgroup [ref=e200]:
+                                                - row "Hide Lead Information First Name Mr. Rahul Lead No LEA18 Last Name Yadav Phone Company svam Mobile Title Fax Lead Source --None-- Email Industry --None-- Website Annual Revenue ($) 0 Lead Status --None-- No Of Employees Rating --None-- Secondary Email Assigned To Administrator Modified Time 2026-07-04 06:14:32 Created Time 2026-07-04 06:14:32" [ref=e201]:
+                                                  - cell "Hide Lead Information First Name Mr. Rahul Lead No LEA18 Last Name Yadav Phone Company svam Mobile Title Fax Lead Source --None-- Email Industry --None-- Website Annual Revenue ($) 0 Lead Status --None-- No Of Employees Rating --None-- Secondary Email Assigned To Administrator Modified Time 2026-07-04 06:14:32 Created Time 2026-07-04 06:14:32" [ref=e202]:
+                                                    - table [ref=e203]:
+                                                      - rowgroup [ref=e204]:
+                                                        - row [ref=e205]:
+                                                          - cell [ref=e206]
+                                                          - cell [ref=e207]
+                                                          - cell [ref=e208]
+                                                          - cell
+                                                        - row "Hide Lead Information" [ref=e209]:
+                                                          - cell "Hide Lead Information" [ref=e210]:
+                                                            - generic [ref=e211]:
+                                                              - link "Hide" [ref=e213] [cursor=pointer]:
+                                                                - /url: javascript:showHideStatus('tblLeadInformation','aidLeadInformation','themes/softed/images/');
+                                                                - img "Hide" [ref=e214]
+                                                              - text: Lead Information
+                                                    - table [ref=e216]:
+                                                      - rowgroup [ref=e217]:
+                                                        - row "First Name Mr. Rahul Lead No LEA18" [ref=e218]:
+                                                          - cell "First Name" [ref=e219]
+                                                          - cell "Mr. Rahul" [ref=e220]
+                                                          - cell "Lead No" [ref=e221]
+                                                          - cell "LEA18" [ref=e222]
+                                                        - row "Last Name Yadav Phone" [ref=e223]:
+                                                          - cell "Last Name" [ref=e224]
+                                                          - cell "Yadav" [ref=e225]
+                                                          - cell "Phone" [ref=e226]
+                                                          - cell [ref=e227]
+                                                        - row "Company svam Mobile" [ref=e228]:
+                                                          - cell "Company" [ref=e229]
+                                                          - cell "svam" [ref=e230]
+                                                          - cell "Mobile" [ref=e231]
+                                                          - cell [ref=e232]
+                                                        - row "Title Fax" [ref=e233]:
+                                                          - cell "Title" [ref=e234]
+                                                          - cell [ref=e235]
+                                                          - cell "Fax" [ref=e236]
+                                                          - cell [ref=e237]
+                                                        - row "Lead Source --None-- Email" [ref=e238]:
+                                                          - cell "Lead Source" [ref=e239]
+                                                          - cell "--None--" [ref=e240]:
+                                                            - generic [ref=e241]: "--None--"
+                                                          - cell "Email" [ref=e242]
+                                                          - cell [ref=e243]:
+                                                            - generic:
+                                                              - link:
+                                                                - /url: javascript:InternalMailer(132,46,'email','Leads','record_id');
+                                                        - row "Industry --None-- Website" [ref=e244]:
+                                                          - cell "Industry" [ref=e245]
+                                                          - cell "--None--" [ref=e246]:
+                                                            - generic [ref=e247]: "--None--"
+                                                          - cell "Website" [ref=e248]
+                                                          - cell [ref=e249]:
+                                                            - generic:
+                                                              - link:
+                                                                - /url: ""
+                                                        - row "Annual Revenue ($) 0 Lead Status --None--" [ref=e250]:
+                                                          - cell "Annual Revenue ($)" [ref=e251]
+                                                          - cell "0" [ref=e252]
+                                                          - cell "Lead Status" [ref=e253]
+                                                          - cell "--None--" [ref=e254]:
+                                                            - generic [ref=e255]: "--None--"
+                                                        - row "No Of Employees Rating --None--" [ref=e256]:
+                                                          - cell "No Of Employees" [ref=e257]
+                                                          - cell [ref=e258]
+                                                          - cell "Rating" [ref=e259]
+                                                          - cell "--None--" [ref=e260]:
+                                                            - generic [ref=e261]: "--None--"
+                                                        - row "Secondary Email Assigned To Administrator" [ref=e262]:
+                                                          - cell "Secondary Email" [ref=e263]
+                                                          - cell [ref=e264]:
+                                                            - generic:
+                                                              - link:
+                                                                - /url: javascript:InternalMailer(132,55,'secondaryemail','Leads','record_id');
+                                                          - cell "Assigned To" [ref=e265]
+                                                          - cell "Administrator" [ref=e266]:
+                                                            - link "Administrator" [ref=e268] [cursor=pointer]:
+                                                              - /url: index.php?module=Users&action=DetailView&record=1
+                                                        - row "Modified Time 2026-07-04 06:14:32 Created Time 2026-07-04 06:14:32" [ref=e269]:
+                                                          - cell "Modified Time" [ref=e270]
+                                                          - cell "2026-07-04 06:14:32" [ref=e271]
+                                                          - cell "Created Time" [ref=e272]
+                                                          - cell "2026-07-04 06:14:32" [ref=e273]
+                                                - row "Locate Map Hide Address Information Street PO Box Postal Code City Country State" [ref=e274]:
+                                                  - cell "Locate Map Hide Address Information Street PO Box Postal Code City Country State" [ref=e275]:
+                                                    - table [ref=e276]:
+                                                      - rowgroup [ref=e277]:
+                                                        - row "Locate Map" [ref=e278]:
+                                                          - cell [ref=e279]
+                                                          - cell [ref=e280]
+                                                          - cell [ref=e281]
+                                                          - cell "Locate Map" [ref=e282]:
+                                                            - button "Locate Map" [ref=e283]
+                                                        - row "Hide Address Information" [ref=e284]:
+                                                          - cell "Hide Address Information" [ref=e285]:
+                                                            - generic [ref=e286]:
+                                                              - link "Hide" [ref=e288] [cursor=pointer]:
+                                                                - /url: javascript:showHideStatus('tblAddressInformation','aidAddressInformation','themes/softed/images/');
+                                                                - img "Hide" [ref=e289]
+                                                              - text: Address Information
+                                                    - table [ref=e291]:
+                                                      - rowgroup [ref=e292]:
+                                                        - row "Street PO Box" [ref=e293]:
+                                                          - cell "Street" [ref=e294]
+                                                          - cell [ref=e295]
+                                                          - cell "PO Box" [ref=e296]
+                                                          - cell [ref=e297]
+                                                        - row "Postal Code City" [ref=e298]:
+                                                          - cell "Postal Code" [ref=e299]
+                                                          - cell [ref=e300]
+                                                          - cell "City" [ref=e301]
+                                                          - cell [ref=e302]
+                                                        - row "Country State" [ref=e303]:
+                                                          - cell "Country" [ref=e304]
+                                                          - cell [ref=e305]
+                                                          - cell "State" [ref=e306]
+                                                          - cell [ref=e307]
+                                                - row "Hide Description Information Description" [ref=e308]:
+                                                  - cell "Hide Description Information Description" [ref=e309]:
+                                                    - table [ref=e310]:
+                                                      - rowgroup [ref=e311]:
+                                                        - row [ref=e312]:
+                                                          - cell [ref=e313]
+                                                          - cell [ref=e314]
+                                                          - cell [ref=e315]
+                                                          - cell [ref=e316]
+                                                        - row "Hide Description Information" [ref=e317]:
+                                                          - cell "Hide Description Information" [ref=e318]:
+                                                            - generic [ref=e319]:
+                                                              - link "Hide" [ref=e321] [cursor=pointer]:
+                                                                - /url: javascript:showHideStatus('tblDescriptionInformation','aidDescriptionInformation','themes/softed/images/');
+                                                                - img "Hide" [ref=e322]
+                                                              - text: Description Information
+                                                    - table [ref=e324]:
+                                                      - rowgroup [ref=e325]:
+                                                        - row "Description" [ref=e326]:
+                                                          - cell "Description" [ref=e327]
+                                                          - cell [ref=e328]
+                                                - 'row "Hide Comments Information Show : All Add Comment Save or Clear" [ref=e329]':
+                                                  - 'cell "Hide Comments Information Show : All Add Comment Save or Clear" [ref=e330]':
+                                                    - table [ref=e331]:
+                                                      - rowgroup [ref=e332]:
+                                                        - 'row "Hide Comments Information Show : All" [ref=e333]':
+                                                          - 'cell "Hide Comments Information Show : All" [ref=e334]':
+                                                            - generic [ref=e335]:
+                                                              - link "Hide" [ref=e337] [cursor=pointer]:
+                                                                - /url: javascript:showHideStatus('tblModCommentsDetailViewBlockCommentWidget','aidModCommentsDetailViewBlockCommentWidget','$IMAGE_PATH');
+                                                                - img "Hide" [ref=e338]
+                                                              - text: Comments Information
+                                                            - generic [ref=e339]:
+                                                              - text: "Show :"
+                                                              - combobox [ref=e340]:
+                                                                - option "All" [selected]
+                                                                - option "Last 5"
+                                                                - option "Mine"
+                                                    - table [ref=e342]:
+                                                      - rowgroup [ref=e343]:
+                                                        - row [ref=e344]:
+                                                          - cell [ref=e345]
+                                                        - row "Add Comment Save or Clear" [ref=e347]:
+                                                          - cell "Add Comment" [ref=e348]
+                                                          - cell "Save or Clear" [ref=e349]:
+                                                            - generic [ref=e350]:
+                                                              - textbox [ref=e351]
+                                                              - button "Save" [ref=e352]
+                                                              - text: or
+                                                              - link "Clear" [ref=e353] [cursor=pointer]:
+                                                                - /url: javascript:;
+                                                - row
+                                  - 'cell "Actions Send Mail Add Event Add To Do Convert Lead Add Note Send SMS Select template to Mail Merge: Create Mail Merge templates" [ref=e354]':
+                                    - table [ref=e355]:
+                                      - rowgroup [ref=e356]:
+                                        - row "Actions" [ref=e357]:
+                                          - cell "Actions" [ref=e358]
+                                        - row "Send Mail" [ref=e359]:
+                                          - cell "Send Mail" [ref=e360]:
+                                            - link [ref=e361] [cursor=pointer]:
+                                              - /url: javascript:void(0);
+                                              - img [ref=e362]
+                                            - link "Send Mail" [ref=e363] [cursor=pointer]:
+                                              - /url: javascript:void(0);
+                                        - row "Add Event" [ref=e364]:
+                                          - cell "Add Event" [ref=e365]:
+                                            - link [ref=e366] [cursor=pointer]:
+                                              - /url: index.php?module=Calendar&action=EditView&return_module=Leads&return_action=DetailView&activity_mode=Events&return_id=132&parent_id=132&parenttab=Marketing
+                                              - img [ref=e367]
+                                            - link "Add Event" [ref=e368] [cursor=pointer]:
+                                              - /url: index.php?module=Calendar&action=EditView&return_module=Leads&return_action=DetailView&activity_mode=Events&return_id=132&parent_id=132&parenttab=Marketing
+                                        - row "Add To Do" [ref=e369]:
+                                          - cell "Add To Do" [ref=e370]:
+                                            - link [ref=e371] [cursor=pointer]:
+                                              - /url: index.php?module=Calendar&action=EditView&return_module=Leads&return_action=DetailView&activity_mode=Task&return_id=132&parent_id=132&parenttab=Marketing
+                                              - img [ref=e372]
+                                            - link "Add To Do" [ref=e373] [cursor=pointer]:
+                                              - /url: index.php?module=Calendar&action=EditView&return_module=Leads&return_action=DetailView&activity_mode=Task&return_id=132&parent_id=132&parenttab=Marketing
+                                        - row "Convert Lead" [ref=e374]:
+                                          - cell "Convert Lead" [ref=e375]:
+                                            - link [ref=e376] [cursor=pointer]:
+                                              - /url: javascript:void(0);
+                                              - img [ref=e377]
+                                            - link "Convert Lead" [ref=e378] [cursor=pointer]:
+                                              - /url: javascript:void(0);
+                                    - table [ref=e379]:
+                                      - rowgroup [ref=e380]:
+                                        - row "Add Note" [ref=e381]:
+                                          - cell "Add Note" [ref=e382]:
+                                            - link [ref=e383] [cursor=pointer]:
+                                              - /url: index.php?module=Documents&action=EditView&return_module=Leads&return_action=DetailView&return_id=132&parent_id=132
+                                              - img [ref=e384]
+                                            - link "Add Note" [ref=e385] [cursor=pointer]:
+                                              - /url: index.php?module=Documents&action=EditView&return_module=Leads&return_action=DetailView&return_id=132&parent_id=132
+                                        - row "Send SMS" [ref=e386]:
+                                          - cell "Send SMS" [ref=e387]:
+                                            - link "Send SMS" [ref=e388] [cursor=pointer]:
+                                              - /url: javascript:SMSNotifierCommon.displaySelectWizard_DetailView('Leads', '132');
+                                    - table [ref=e390]:
+                                      - rowgroup [ref=e391]:
+                                        - row "Select template to Mail Merge:" [ref=e392]:
+                                          - cell "Select template to Mail Merge:" [ref=e393]
+                                        - row "Create Mail Merge templates" [ref=e394]:
+                                          - cell "Create Mail Merge templates" [ref=e395]:
+                                            - link "Create Mail Merge templates" [ref=e396] [cursor=pointer]:
+                                              - /url: index.php?module=Settings&action=upload&tempModule=Leads&parenttab=Settings
+                        - row "Lead Information More Information Edit Duplicate Delete Previous JUMP Next" [ref=e397]:
+                          - cell "Lead Information More Information Edit Duplicate Delete Previous JUMP Next" [ref=e398]:
+                            - table [ref=e399]:
+                              - rowgroup [ref=e400]:
+                                - row "Lead Information More Information Edit Duplicate Delete Previous JUMP Next" [ref=e401]:
+                                  - cell [ref=e402]
+                                  - cell "Lead Information" [ref=e403]
+                                  - cell [ref=e404]
+                                  - cell "More Information" [ref=e405] [cursor=pointer]:
+                                    - link "More Information" [ref=e406]:
+                                      - /url: index.php?action=CallRelatedList&module=Leads&record=132&parenttab=Marketing
+                                  - cell "Edit Duplicate Delete Previous JUMP Next" [ref=e407]:
+                                    - button "Edit" [ref=e408]
+                                    - button "Duplicate" [ref=e409]
+                                    - button "Delete" [ref=e410]
+                                    - img "Previous" [ref=e411]
+                                    - img "JUMP" [ref=e412]
+                                    - img "Next" [ref=e413]
+                - cell [ref=e414]:
+                  - img [ref=e415]
+          - table [ref=e416]:
+            - rowgroup [ref=e417]:
+              - row "Powered by vtiger CRM 5.4.0 © 2004-2026 vtiger.com | Read License | Privacy Policy" [ref=e418]:
+                - cell "Powered by vtiger CRM 5.4.0" [ref=e419]:
+                  - generic [ref=e420]: Powered by vtiger CRM 5.4.0
+                - cell "© 2004-2026 vtiger.com | Read License | Privacy Policy" [ref=e421]:
+                  - generic [ref=e422]:
+                    - text: © 2004-2026
+                    - link "vtiger.com" [ref=e423] [cursor=pointer]:
+                      - /url: http://www.vtiger.com
+                    - text: "|"
+                    - link "Read License" [ref=e424] [cursor=pointer]:
+                      - /url: javascript:mypopup()
+                    - text: "|"
+                    - link "Privacy Policy" [ref=e425] [cursor=pointer]:
+                      - /url: http://www.vtiger.com/products/crm/privacy_policy.html
+      - row [ref=e426]:
+        - cell [ref=e427]
+```
